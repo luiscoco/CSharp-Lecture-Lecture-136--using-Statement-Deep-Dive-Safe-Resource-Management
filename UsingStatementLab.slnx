@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="UsingStatementLab.Tests/UsingStatementLab.Tests.csproj" />
+  <Project Path="UsingStatementLab/UsingStatementLab.csproj" />
+</Solution>

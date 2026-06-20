@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 136 - using Statement Deep Dive Safe Resource Management in C#\UsingStatementLab\bin\Debug\net10.0\UsingStatementLab.exe
+C:\Learn C#\4. Practice Prompts\Lecture 136 - using Statement Deep Dive Safe Resource Management in C#\UsingStatementLab\bin\Debug\net10.0\UsingStatementLab.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 136 - using Statement Deep Dive Safe Resource Management in C#\UsingStatementLab\bin\Debug\net10.0\UsingStatementLab.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 136 - using Statement Deep Dive Safe Resource Management in C#\UsingStatementLab\bin\Debug\net10.0\UsingStatementLab.dll
+C:\Learn C#\4. Practice Prompts\Lecture 136 - using Statement Deep Dive Safe Resource Management in C#\UsingStatementLab\bin\Debug\net10.0\UsingStatementLab.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 136 - using Statement Deep Dive Safe Resource Management in C#\UsingStatementLab\obj\Debug\net10.0\UsingStatementLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 136 - using Statement Deep Dive Safe Resource Management in C#\UsingStatementLab\obj\Debug\net10.0\UsingStatementLab.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 136 - using Statement Deep Dive Safe Resource Management in C#\UsingStatementLab\obj\Debug\net10.0\UsingStatementLab.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 136 - using Statement Deep Dive Safe Resource Management in C#\UsingStatementLab\obj\Debug\net10.0\UsingStatementLab.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 136 - using Statement Deep Dive Safe Resource Management in C#\UsingStatementLab\obj\Debug\net10.0\UsingStatementLab.dll
+C:\Learn C#\4. Practice Prompts\Lecture 136 - using Statement Deep Dive Safe Resource Management in C#\UsingStatementLab\obj\Debug\net10.0\refint\UsingStatementLab.dll
+C:\Learn C#\4. Practice Prompts\Lecture 136 - using Statement Deep Dive Safe Resource Management in C#\UsingStatementLab\obj\Debug\net10.0\UsingStatementLab.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 136 - using Statement Deep Dive Safe Resource Management in C#\UsingStatementLab\obj\Debug\net10.0\UsingStatementLab.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 136 - using Statement Deep Dive Safe Resource Management in C#\UsingStatementLab\obj\Debug\net10.0\ref\UsingStatementLab.dll
